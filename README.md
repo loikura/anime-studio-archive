@@ -1,6 +1,6 @@
-# 番剧制作站归档
+# StudioArchive · 番剧制作站归档
 
-制作站已合并至 [anime-toolkit](https://github.com/loikura/anime-toolkit)。新版本、使用说明和后续变更集中在合并后的仓库。
+制作站已合并至 [AnimeKit](https://github.com/loikura/AnimeKit)。维护中的[制作工具说明](https://github.com/loikura/AnimeKit/blob/main/docs/studio.md)包含装配步骤。查阅旧版本时可从 [工作区模型](public/studio-model.js)、[Canvas 导出](public/studio-export.js) 和 [服务端接口](server/studio.mjs) 进入。
 
 三种制作工具共用工作区模型和图片导出流程。从夯到拉支持拖放海报，追番档案计算类型、已看集数和估计时长，喜好表支持按格子填写内容。
 
